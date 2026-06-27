@@ -1,0 +1,17 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# Care Transition Efficiency & Placement Outcome Analytics
+# U.S. Department of Health and Human Services · UAC Program Dashboard
+# ─────────────────────────────────────────────────────────────────────────────
+# Install all dependencies with:
+#   pip install -r requirements.txt
+# ─────────────────────────────────────────────────────────────────────────────
+
+# ── Core Web Framework ────────────────────────────────────────────────────────
+streamlit==1.31.0           # Interactive dashboard framework
+
+# ── Data Visualization ────────────────────────────────────────────────────────
+plotly==5.18.0              # Interactive charts (area, bar, scatter, Sankey, heatmap)
+
+# ── Data Processing ───────────────────────────────────────────────────────────
+pandas==2.2.0               # Data manipulation, aggregation, and date parsing
+numpy==1.26.4               # Numerical computations, rolling stats, Z-scores
